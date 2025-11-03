@@ -1,0 +1,27 @@
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+
+# Local configuration file (if it has secrets)
+config.py
+
+# Development directory
+dev/
+
+# Qt/QML environment file (ignore to be safe)
+environment.yml
+.env
+requirements.txt
+
+# Streamlit secrets and config
+.streamlit/
+secrets.toml
+
+# RAG articles/data directory
+articles/
+
+# Other common ignores
+.DS_Store       # macOS folder metadata
+.vscode/        # VSCode editor settings
+.idea/          # PyCharm IDE settings
+*.log           # Log files
